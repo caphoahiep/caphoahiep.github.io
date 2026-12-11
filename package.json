@@ -1,0 +1,1 @@
+{"name":"smart-kpi-web","private":true,"type":"module","scripts":{"check":"node --check assets/app.js && node --check assets/api.js && node --check assets/demo.js"}}
